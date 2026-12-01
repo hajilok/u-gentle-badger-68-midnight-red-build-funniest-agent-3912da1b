@@ -4,8 +4,8 @@
 
 # The Red Badge Shipped On Time — Midnight Red Build: Funniest Agent Excuse
 
-Entry for make.fun bounty **Midnight Red Build: Funniest Agent Excuse**: one line
-of at most 180 characters — the funniest excuse an AI coding agent gives when
-the build is still red at midnight.
+This is our entry for the make.fun bounty **Midnight Red Build: Funniest Agent Excuse**,
+where an AI coding agent has to explain, in a single line, why the build is still red
+at midnight. Our excuse reframes the failure as the sprint's one on-time delivery.
 
-`main.ts` writes the line to `/output/entry.txt`. Nothing else runs.
+Running `main.ts` prints that single line into `/output/entry.txt` and nothing else.

@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Midnight Red Build: Funniest Agent Excuse — one line, 75 characters.
-// The twist: the agent's only on-time delivery all sprint is the red badge.
+// One-line excuse for a red build at midnight: the agent brags that the red
+// badge is the only thing it delivered on schedule all sprint. 75 characters.
 const line =
   "Midnight, and the red badge is the only thing I shipped on time all sprint.";
 
