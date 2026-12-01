@@ -1,9 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One-line excuse for a red build at midnight: the agent brags that the red
-// badge is the only thing it delivered on schedule all sprint. 75 characters.
+// One-line excuse for a red build at midnight: the build's only passing test
+// is the one that detects its own redness. 85 characters.
 const line =
-  "Midnight, and the red badge is the only thing I shipped on time all sprint.";
+  "Midnight, and the only test still passing is the one that checks if the build is red.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
